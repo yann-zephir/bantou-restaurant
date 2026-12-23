@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Bantou Restaurant à Makepe, Douala : cuisine camerounaise, restauration, service traiteur et événements. Le N°1 du Goût et de L’expérience Client." name="description"/>
+<meta content="#17120d" name="theme-color"/>
+<title>Bantou Restaurant | Le N°1 du Goût et de L’expérience Client</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&amp;family=Playfair+Display:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="css/style.css" rel="stylesheet"/>
+</head>
+<body>
+<div class="topbar">Cuisine camerounaise • Service traiteur • Événementiel <span>Ouvert 7 jours sur 7</span></div>
+<header class="site-header">
+<a aria-label="Bantou Restaurant, accueil" class="brand" href="#accueil">
+<img alt="Logo Bantou Restaurant" src="assets/logo-bantou.webp"/>
+<span>BANTOU<small>RESTAURANT &amp; ÉVÉNEMENTIEL</small></span>
+</a>
+<button aria-expanded="false" aria-label="Ouvrir le menu" class="menu-toggle" id="menu-toggle">☰</button>
+<nav class="nav-links" id="nav-links">
+<a href="#accueil">Accueil</a><a href="#apropos">À propos</a><a href="#menu">Notre menu</a>
+<a href="#galerie">Galerie</a><a href="#evenements">Événements</a><a href="#contact">Contact</a>
+<a class="nav-cta" href="#reservation">Réserver une table</a>
+</nav>
+</header>
+<main>
+<section class="hero" id="accueil">
+<div class="hero-shade"></div>
+<div class="hero-content">
+<p class="eyebrow">Bienvenue chez Bantou</p>
+<h1>Le N°1 du Goût et de<br/><em>L’expérience Client.</em></h1>
+<p>Découvrez une cuisine généreuse aux saveurs du Cameroun, dans un cadre chaleureux pensé pour vos repas et vos grands moments.</p>
+<div class="hero-actions"><a class="btn btn-gold" href="#menu">Découvrir notre menu</a><a class="btn btn-outline" href="#reservation">Réserver une table</a></div>
+</div>
+<div class="hero-note"><span>Saveurs authentiques</span><b>Depuis Douala, avec passion.</b></div>
+</section>
+<section class="intro section" id="apropos">
+<div class="intro-image"><img alt="Allée décorée et accueillante du restaurant Bantou" src="assets/restaurant-allee.png"/><span class="image-label">Un cadre unique à Makepe</span></div>
+<div class="intro-copy">
+<p class="eyebrow">L'esprit Bantou</p><h2>Bien plus qu’un restaurant,<br/><em>une expérience à partager.</em></h2>
+<p>Bantou vous accueille autour d’une cuisine inspirée des traditions camerounaises et d’un espace convivial pour vos sorties, repas en famille et célébrations.</p>
+<div class="feature-list"><div><b>01</b><span><strong>Cuisine généreuse</strong><small>Des recettes locales et des saveurs authentiques.</small></span></div><div><b>02</b><span><strong>Accueil chaleureux</strong><small>Une attention particulière à chaque visite.</small></span></div><div><b>03</b><span><strong>Événements &amp; traiteur</strong><small>Des espaces et prestations pour vos occasions.</small></span></div></div>
+<a class="text-link" href="#contact">Nous rendre visite <span>↗</span></a>
+</div>
+</section>
+<section class="menu-section section" id="menu">
+<div class="section-heading"><p class="eyebrow">À découvrir</p><h2>Notre <em>menu</em></h2><p>Une sélection de spécialités et de classiques pour satisfaire toutes les envies.</p></div>
+<div aria-label="Filtrer les catégories du menu" class="menu-filters" role="group">
+<button class="filter-btn active" data-filter="tous">Tout</button>
+<button class="filter-btn" data-filter="petit-dejeuner">Petit-déjeuner</button>
+<button class="filter-btn" data-filter="entrees">Entrées</button>
+<button class="filter-btn" data-filter="terroir">Plats du terroir</button>
+<button class="filter-btn" data-filter="accompagnements">Accompagnements</button>
+<button class="filter-btn" data-filter="sauces">Sauces</button>
+</div>
+<div class="menu-grid">
+<article class="menu-card" data-category="petit-dejeuner"><img alt="Petit-déjeuner avec omelette" loading="lazy" src="assets/menu/plat-01.webp"/><div class="card-body"><span class="tag">Petit-déjeuner</span><h3>Omelette aux fines herbes</h3><p>Une omelette légère parfumée aux herbes.</p><div class="card-bottom"><strong>1 500 FCFA</strong><button class="order-item" data-item="Omelette aux fines herbes" data-price="1500">Commander</button></div></div></article>
+<article class="menu-card" data-category="petit-dejeuner"><img alt="Omelette au jambon" loading="lazy" src="assets/menu/plat-02.webp"/><div class="card-body"><span class="tag">Petit-déjeuner</span><h3>Omelette au jambon</h3><p>Un classique gourmand pour bien commencer la journée.</p><div class="card-bottom"><strong>2 000 FCFA</strong><button class="order-item" data-item="Omelette au jambon" data-price="2000">Commander</button></div></div></article>
+<article class="menu-card" data-category="petit-dejeuner"><img alt="Omelette au fromage" loading="lazy" src="https://images.unsplash.com/photo-1525351484163-7529414344d8?w=900&amp;q=85&amp;fit=crop&amp;crop=entropy&amp;sig=3"/><div class="card-body"><span class="tag">Petit-déjeuner</span><h3>Omelette au fromage</h3><p>Une omelette généreuse au fromage.</p><div class="card-bottom"><strong>3 000 FCFA</strong><button class="order-item" data-item="Omelette au fromage" data-price="3000">Commander</button></div></div></article>
+<article class="menu-card" data-category="petit-dejeuner"><img alt="Omelette aux légumes" loading="lazy" src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?w=900&amp;q=85"/><div class="card-body"><span class="tag">Petit-déjeuner</span><h3>Omelette aux légumes</h3><p>Une option colorée aux légumes.</p><div class="card-bottom"><strong>1 500 FCFA</strong><button class="order-item" data-item="Omelette aux légumes" data-price="1500">Commander</button></div></div></article>
+<article class="menu-card" data-category="petit-dejeuner"><img alt="Omelette nature" loading="lazy" src="https://images.unsplash.com/photo-1494597564530-871f2b93ac55?w=900&amp;q=85"/><div class="card-body"><span class="tag">Petit-déjeuner</span><h3>Omelette nature</h3><p>Simple et savoureuse.</p><div class="card-bottom"><strong>1 000 FCFA</strong><button class="order-item" data-item="Omelette nature" data-price="1000">Commander</button></div></div></article>
+<article class="menu-card" data-category="entrees"><img alt="Avocat farci" loading="lazy" src="assets/menu/plat-03.webp"/><div class="card-body"><span class="tag">Entrée</span><h3>Avocat farci au thon</h3><p>Fraîcheur et douceur pour commencer le repas.</p><div class="card-bottom"><strong>4 000 FCFA</strong><button class="order-item" data-item="Avocat farci au thon" data-price="4000">Commander</button></div></div></article>
+<article class="menu-card" data-category="entrees"><img alt="Salade aux crevettes" loading="lazy" src="assets/menu/plat-04.webp"/><div class="card-body"><span class="tag">Entrée</span><h3>Salade aux crevettes</h3><p>Une salade fraîche aux notes marines.</p><div class="card-bottom"><strong>4 000 FCFA</strong><button class="order-item" data-item="Salade aux crevettes" data-price="4000">Commander</button></div></div></article>
+<article class="menu-card" data-category="entrees"><img alt="Salade Bantou" loading="lazy" src="assets/menu/plat-05.webp"/><div class="card-body"><span class="tag">Entrée</span><h3>Salade Bantou</h3><p>La fraîcheur maison à découvrir.</p><div class="card-bottom"><strong>3 000 FCFA</strong><button class="order-item" data-item="Salade Bantou" data-price="3000">Commander</button></div></div></article>
+<article class="menu-card" data-category="entrees"><img alt="Concombre au thon et crevettes" loading="lazy" src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=900&amp;q=85"/><div class="card-body"><span class="tag">Entrée</span><h3>Concombre au thon et crevettes</h3><p>Une entrée fraîche et délicate.</p><div class="card-bottom"><strong>4 000 FCFA</strong><button class="order-item" data-item="Concombre au thon et crevettes" data-price="4000">Commander</button></div></div></article>
+<article class="menu-card" data-category="entrees"><img alt="Aumônière forestière au saumon" loading="lazy" src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=900&amp;q=85"/><div class="card-body"><span class="tag">Entrée</span><h3>Aumônière forestière au saumon</h3><p>Une entrée raffinée aux saveurs gourmandes.</p><div class="card-bottom"><strong>6 000 FCFA</strong><button class="order-item" data-item="Aumônière forestière au saumon" data-price="6000">Commander</button></div></div></article>
+<article class="menu-card" data-category="terroir"><img alt="Escargots sautés" loading="lazy" src="assets/menu/plat-06.webp"/><div class="card-body"><span class="tag">Plat du terroir</span><h3>Escargots sautés</h3><p>Une spécialité savoureuse.</p><div class="card-bottom"><strong>3 500 FCFA</strong><button class="order-item" data-item="Escargots sautés" data-price="3500">Commander</button></div></div></article>
+<article class="menu-card" data-category="terroir"><img alt="Eru camerounais" loading="lazy" src="assets/menu/plat-07.webp"/><div class="card-body"><span class="tag">Plat du terroir</span><h3>Eru</h3><p>Un incontournable de la cuisine camerounaise.</p><div class="card-bottom"><strong>3 000 FCFA</strong><button class="order-item" data-item="Eru" data-price="3000">Commander</button></div></div></article>
+<article class="menu-card" data-category="terroir"><img alt="Ndolé à la viande de bœuf" loading="lazy" src="https://camerounactuel.com/wp-content/uploads/2024/05/Ndole-1_jpg2.jpeg"/><div class="card-body"><span class="tag">Plat du terroir</span><h3>Ndolé viande de bœuf</h3><p>Le goût authentique d’un grand classique.</p><div class="card-bottom"><strong>3 500 FCFA</strong><button class="order-item" data-item="Ndolé viande de bœuf" data-price="3500">Commander</button></div></div></article>
+<article class="menu-card" data-category="terroir"><img alt="Ndolé crevettes et viande" loading="lazy" src="assets/menu/plat-08.webp"/><div class="card-body"><span class="tag">Plat du terroir</span><h3>Ndolé crevettes + viande</h3><p>Une version généreuse et savoureuse.</p><div class="card-bottom"><strong>4 000 FCFA</strong><button class="order-item" data-item="Ndolé crevettes et viande" data-price="4000">Commander</button></div></div></article>
+<article class="menu-card" data-category="terroir"><img alt="Taro sauce jaune" loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/e/e8/Le_Taro_-_Sauce_jaune%2C_un_plat_camerounais.jpg"/><div class="card-body"><span class="tag special-tag">Spécialité du dimanche</span><h3>Taro sauce jaune</h3><p>La spécialité dominicale de la maison.</p><div class="card-bottom"><strong>5 000 FCFA</strong><button class="order-item" data-item="Taro sauce jaune (dimanche)" data-price="5000">Commander</button></div></div></article>
+<article class="menu-card" data-category="accompagnements"><img alt="Riz vapeur" loading="lazy" src="https://images.unsplash.com/photo-1516684732162-798a0062be99?w=900&amp;q=85"/><div class="card-body"><span class="tag">Accompagnement</span><h3>Riz vapeur</h3><p>Un accompagnement simple et léger.</p><div class="card-bottom"><strong>500 FCFA</strong><button class="order-item" data-item="Riz vapeur" data-price="500">Commander</button></div></div></article>
+<article class="menu-card" data-category="accompagnements"><img alt="Riz aux légumes" loading="lazy" src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=900&amp;q=85"/><div class="card-body"><span class="tag">Accompagnement</span><h3>Riz aux légumes</h3><p>Du riz agrémenté de légumes.</p><div class="card-bottom"><strong>500 FCFA</strong><button class="order-item" data-item="Riz aux légumes" data-price="500">Commander</button></div></div></article>
+<article class="menu-card" data-category="accompagnements"><img alt="Plantain frit" loading="lazy" src="assets/menu/plat-09.webp"/><div class="card-body"><span class="tag">Accompagnement</span><h3>Plantain frit</h3><p>Des morceaux de plantain dorés.</p><div class="card-bottom"><strong>500 FCFA</strong><button class="order-item" data-item="Plantain frit" data-price="500">Commander</button></div></div></article>
+<article class="menu-card" data-category="accompagnements"><img alt="Frites de pomme de terre" loading="lazy" src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=900&amp;q=85"/><div class="card-body"><span class="tag">Accompagnement</span><h3>Frites de pomme de terre</h3><p>Des frites croustillantes.</p><div class="card-bottom"><strong>500 FCFA</strong><button class="order-item" data-item="Frites de pomme de terre" data-price="500">Commander</button></div></div></article>
+<article class="menu-card" data-category="accompagnements"><img alt="Miondo" loading="lazy" src="assets/menu/plat-10.webp"/><div class="card-body"><span class="tag">Accompagnement</span><h3>Miondo</h3><p>Un accompagnement traditionnel.</p><div class="card-bottom"><strong>500 FCFA</strong><button class="order-item" data-item="Miondo" data-price="500">Commander</button></div></div></article>
+<article class="menu-card" data-category="sauces"><img alt="Sauce provinciale" loading="lazy" src="https://images.unsplash.com/photo-1472476443507-c7a5948772fc?w=900&amp;q=85"/><div class="card-body"><span class="tag">Sauce</span><h3>Sauce provinciale</h3><p>Pour accompagner vos plats préférés.</p><div class="card-bottom"><strong>1 000 FCFA</strong><button class="order-item" data-item="Sauce provinciale" data-price="1000">Commander</button></div></div></article>
+<article class="menu-card" data-category="sauces"><img alt="Sauce aux poivres" loading="lazy" src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=900&amp;q=85"/><div class="card-body"><span class="tag">Sauce</span><h3>Sauce aux poivres</h3><p>Une touche relevée et parfumée.</p><div class="card-bottom"><strong>1 000 FCFA</strong><button class="order-item" data-item="Sauce aux poivres" data-price="1000">Commander</button></div></div></article>
+<article class="menu-card" data-category="sauces"><img alt="Sauce basquaise" loading="lazy" src="assets/menu/plat-11.webp"/><div class="card-body"><span class="tag">Sauce</span><h3>Sauce basquaise</h3><p>Une sauce riche en saveurs.</p><div class="card-bottom"><strong>1 000 FCFA</strong><button class="order-item" data-item="Sauce basquaise" data-price="1000">Commander</button></div></div></article>
+<article class="menu-card" data-category="sauces"><img alt="Sauce crème fraîche" loading="lazy" src="https://images.unsplash.com/photo-1547592180-85f173990554?w=900&amp;q=85"/><div class="card-body"><span class="tag">Sauce</span><h3>Sauce crème fraîche</h3><p>Une sauce douce et onctueuse.</p><div class="card-bottom"><strong>1 000 FCFA</strong><button class="order-item" data-item="Sauce crème fraîche" data-price="1000">Commander</button></div></div></article>
+</div>
+<p class="menu-disclaimer">Sélection indicative du menu. La disponibilité et les prix peuvent évoluer : confirmez votre commande auprès de l’équipe Bantou.</p>
+</section>
+<section class="special-banner"><img alt="Affiche Bantou : spécial taro sauce jaune et bouillons variés chaque dimanche" src="assets/affiche-dimanche.webp"/><div><p class="eyebrow">Le rendez-vous du dimanche</p><h2>Les saveurs du terroir<br/><em>vous attendent.</em></h2><p>Taro sauce jaune et bouillons variés, dès 10 h.</p><a class="btn btn-gold" href="https://wa.me/237695731199?text=Bonjour%20Bantou%2C%20je%20souhaite%20avoir%20des%20informations%20sur%20le%20menu%20du%20dimanche." rel="noopener" target="_blank">Demander des informations</a></div></section>
+<section class="gallery-section section" id="galerie"><div class="section-heading"><p class="eyebrow">Notre univers</p><h2>Un lieu pour <em>se retrouver</em></h2><p>Découvrez quelques espaces de Bantou Restaurant.</p></div>
+<div class="gallery-grid"><img alt="Espace de réception décoré" src="assets/espace-reception.webp"/><img alt="Espace de loisirs avec billard" src="assets/espace-billard.webp"/><img alt="Allée végétalisée du restaurant" src="assets/restaurant-allee.png"/><img alt="Affiche de la spécialité du dimanche" src="assets/affiche-dimanche.webp"/></div>
+</section>
+<section class="events-section section" id="evenements"><div class="events-copy"><p class="eyebrow">Vos moments importants</p><h2>Célébrez vos événements<br/><em>chez Bantou.</em></h2><p>Anniversaires, réceptions, rencontres professionnelles ou repas de groupe : contactez notre équipe pour parler de votre projet.</p><ul><li>Location d’espace pour vos célébrations</li><li>Service traiteur et repas pour groupes</li><li>Décoration et accompagnement événementiel</li></ul><a class="btn btn-gold" href="https://wa.me/237677551293?text=Bonjour%20Bantou%2C%20je%20souhaite%20un%20renseignement%20sur%20vos%20prestations%20%C3%A9v%C3%A9nementielles." rel="noopener" target="_blank">Parler de mon événement</a></div><img alt="Salle préparée pour une réception" src="assets/espace-reception.webp"/></section>
+<section class="reservation-section section" id="reservation"><div class="section-heading"><p class="eyebrow">Nous vous attendons</p><h2>Réserver une <em>table</em></h2><p>Envoyez votre demande par WhatsApp. Notre équipe vous confirmera la disponibilité.</p></div>
+<form class="reservation-form" id="reservation-form"><label>Votre nom<input id="client-name" placeholder="Nom et prénom" required="" type="text"/></label><label>Votre téléphone<input id="client-phone" placeholder="6XX XX XX XX" required="" type="tel"/></label><label>Date souhaitée<input id="reservation-date" required="" type="date"/></label><label>Heure souhaitée<input id="reservation-time" required="" type="time"/></label><label>Nombre de personnes<select id="number-guests" required=""><option value="">Choisir</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>Plus de 8</option></select></label><button class="btn btn-gold" type="submit">Envoyer ma demande</button></form>
+</section>
+<section class="contact-section section" id="contact"><div class="contact-copy"><p class="eyebrow">Nous contacter</p><h2>À très bientôt<br/><em>chez Bantou.</em></h2><p>Une question, une réservation ou un projet événementiel ? Notre équipe est à votre écoute.</p><div class="contact-item"><span>📍</span><div><strong>Adresse</strong><p>Douala, Cameroun — zone Makepe DHL / Camtel Makepe, près de Parcours Vita.</p></div></div><div class="contact-item"><span>☎</span><div><strong>Téléphones</strong><p><a href="tel:+237695731199">+237 695 73 11 99</a><br/><a href="tel:+237677551293">+237 677 55 12 93</a></p></div></div><div class="contact-item"><span>✉</span><div><strong>E-mail</strong><p><a href="mailto:contact@bantourestaurant.com">contact@bantourestaurant.com</a></p></div></div><div class="contact-actions"><a class="btn btn-gold" href="https://wa.me/237695731199" rel="noopener" target="_blank">WhatsApp</a><a class="btn btn-outline dark-outline" href="https://www.google.com/maps/search/?api=1&amp;query=Makepe+DHL+Camtel+Makepe+Douala+Cameroon" rel="noopener" target="_blank">Voir l’itinéraire</a></div></div><div class="map-card"><div class="map-pin">⌖</div><h3>Bantou Restaurant</h3><p>Makepe DHL / Camtel Makepe<br/>Douala, Cameroun</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Makepe+DHL+Camtel+Makepe+Douala+Cameroon" rel="noopener" target="_blank">Ouvrir dans Google Maps ↗</a></div></section>
+</main>
+<footer class="footer"><a class="footer-brand" href="#accueil">BANTOU</a><p>Le N°1 du Goût et de L’expérience Client.</p><div><a href="#apropos">À propos</a><a href="#menu">Menu</a><a href="#contact">Contact</a></div><small>© <span id="year"></span> Bantou Restaurant. Tous droits réservés.</small></footer>
+<a aria-label="Contacter Bantou sur WhatsApp" class="floating-whatsapp" href="https://wa.me/237695731199" rel="noopener" target="_blank">✆</a>
+<script src="js/script.js"></script>
+</body>
+</html>
